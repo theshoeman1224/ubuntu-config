@@ -1,0 +1,22 @@
+# Custom keyboard shortcuts. After editing, run:
+#   python3 shortcuts/manage.py apply --dry-run
+#   python3 shortcuts/manage.py apply
+#
+# [shortcuts.<id>]   Unique, stable ID: lowercase letters, digits and hyphens.
+# name               Name shown in GNOME Settings.
+# binding            GTK accelerator, e.g. "<Super>t" or "<Control><Alt>Return".
+# command            Program and arguments as a list. No shell is involved.
+#                    Relative paths such as "scripts/foo.sh" start at this folder.
+# enabled            Optional, defaults to true. false unregisters it on apply.
+
+[shortcuts.terminal]
+name = "Ghostty Terminal"
+binding = "<Super>t"
+command = ["ghostty"]
+enabled = true
+
+[shortcuts.chatgpt]
+name = "ChatGPT"
+binding = "<Super>c"
+command = ["firefox", "--new-window", "https://chatgpt.com"]
+enabled = true
